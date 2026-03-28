@@ -1,0 +1,25 @@
+[project]
+name = "captureone-relocate-all-images"
+version = "0.1.0"
+description = "CLI tool to bulk-relink Capture One catalog images to date-based folder paths via AppleScript"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.3.1",
+]
+
+[project.scripts]
+c1-relocate = "main:cli"
+
+[tool.uv.workspace]
+members = [
+    ".",
+]
+
+[tool.uv.sources]
+captureone-relocate-all-images = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "captureone-relocate-all-images",
+]
